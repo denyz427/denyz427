@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm denyz427</h1>
+<h1 align="center">Hi, I am Dennis</h1>
 
 <p align="center">
   <b>I build software that connects a business system to printers, cash drawers and phones.</b><br>
