@@ -9,14 +9,6 @@
   <a href="https://apps.odoo.com/apps/modules/browse?author=denyz427"><img src="https://img.shields.io/badge/Odoo_Apps_Store-27_apps_live-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo Apps store: 27 apps live"></a>
 </p>
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><h3>27</h3><a href="https://apps.odoo.com/apps/modules/browse?author=denyz427">apps on the Odoo Apps store</a></td>
-  </tr>
-</table>
-</div>
-
 > [!TIP]
 > **Running Odoo 19?** My apps close everyday gaps in Point of Sale, Sales, Purchase, Inventory, Accounting and HR. Each one imports as a zip on Odoo Online, Odoo.sh or self-hosted Odoo 19 (two accounting apps need Enterprise).
 >
