@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 96" width="888" height="96" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 96" width="952" height="96" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle">
   <title id="t">How DmPOS prints</title>
-  <desc id="d">Odoo Point of Sale in the browser sends print jobs over local HTTPS to DmPOS on the cashier's PC (https://127.0.0.1). DmPOS sends them over COM, USB, the network or a Windows driver to receipt, dot-matrix and laser printers and the cash drawer.</desc>
+  <desc id="d">Odoo in the browser (Point of Sale and back office) sends print jobs over local HTTPS to DmPOS on the PC that prints (https://127.0.0.1). DmPOS sends them over COM, USB, the network or a Windows driver to receipt, dot-matrix and laser printers and the cash drawer.</desc>
 
   <!-- Every text sits on a filled shape, so the picture reads the same on a light and on a dark page. -->
 
-  <!-- Box 1: Odoo Point of Sale -->
-  <rect x="2" y="14" width="160" height="68" rx="8" fill="#24292f" stroke="#7d8590" stroke-width="1.5"/>
-  <text fill="#ffffff"><tspan x="82" y="44" font-weight="600">Odoo Point of Sale</tspan><tspan x="82" y="64">in the browser</tspan></text>
+  <!-- Box 1: Odoo -->
+  <rect x="2" y="14" width="214" height="68" rx="8" fill="#24292f" stroke="#7d8590" stroke-width="1.5"/>
+  <text fill="#ffffff"><tspan x="109" y="44" font-weight="600">Odoo in the browser</tspan><tspan x="109" y="64">Point of Sale and back office</tspan></text>
 
-  <!-- Arrow 1: Odoo Point of Sale to DmPOS -->
-  <path d="M162 48H292" stroke="#7d8590" stroke-width="2"/>
-  <path d="M302 48l-12-6v12z" fill="#7d8590"/>
-  <rect x="172" y="27" width="104" height="42" rx="6" fill="#eaeef2" stroke="#7d8590"/>
-  <text fill="#24292f" font-size="13"><tspan x="224" y="44">print jobs over</tspan><tspan x="224" y="61">local HTTPS</tspan></text>
+  <!-- Arrow 1: Odoo to DmPOS -->
+  <path d="M216 48H346" stroke="#7d8590" stroke-width="2"/>
+  <path d="M356 48l-12-6v12z" fill="#7d8590"/>
+  <rect x="234" y="27" width="104" height="42" rx="6" fill="#eaeef2" stroke="#7d8590"/>
+  <text fill="#24292f" font-size="13"><tspan x="286" y="44">print jobs over</tspan><tspan x="286" y="61">local HTTPS</tspan></text>
 
   <!-- Box 2: DmPOS -->
-  <rect x="302" y="14" width="214" height="68" rx="8" fill="#24292f" stroke="#7d8590" stroke-width="1.5"/>
-  <text fill="#ffffff"><tspan x="409" y="44" font-weight="600">DmPOS on the cashier's PC</tspan><tspan x="409" y="64">https://127.0.0.1</tspan></text>
+  <rect x="356" y="14" width="224" height="68" rx="8" fill="#24292f" stroke="#7d8590" stroke-width="1.5"/>
+  <text fill="#ffffff"><tspan x="468" y="44" font-weight="600">DmPOS on the PC that prints</tspan><tspan x="468" y="64">https://127.0.0.1</tspan></text>
 
   <!-- Arrow 2: DmPOS to the printers -->
-  <path d="M516 48H678" stroke="#7d8590" stroke-width="2"/>
-  <path d="M688 48l-12-6v12z" fill="#7d8590"/>
-  <rect x="526" y="27" width="136" height="42" rx="6" fill="#eaeef2" stroke="#7d8590"/>
-  <text fill="#24292f" font-size="13"><tspan x="594" y="44">COM, USB, network</tspan><tspan x="594" y="61">or Windows driver</tspan></text>
+  <path d="M580 48H742" stroke="#7d8590" stroke-width="2"/>
+  <path d="M752 48l-12-6v12z" fill="#7d8590"/>
+  <rect x="590" y="27" width="136" height="42" rx="6" fill="#eaeef2" stroke="#7d8590"/>
+  <text fill="#24292f" font-size="13"><tspan x="658" y="44">COM, USB, network</tspan><tspan x="658" y="61">or Windows driver</tspan></text>
 
   <!-- Box 3: printers and cash drawer -->
-  <rect x="688" y="14" width="198" height="68" rx="8" fill="#24292f" stroke="#7d8590" stroke-width="1.5"/>
-  <text fill="#ffffff"><tspan x="787" y="44">Receipt, dot-matrix and</tspan><tspan x="787" y="64">laser printers, cash drawer</tspan></text>
+  <rect x="752" y="14" width="198" height="68" rx="8" fill="#24292f" stroke="#7d8590" stroke-width="1.5"/>
+  <text fill="#ffffff"><tspan x="851" y="44">Receipt, dot-matrix and</tspan><tspan x="851" y="64">laser printers, cash drawer</tspan></text>
 </svg>
